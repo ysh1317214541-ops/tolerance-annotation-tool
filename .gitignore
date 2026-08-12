@@ -1,0 +1,22 @@
+# Runtime data
+*_log.txt
+
+# Build output and downloaded build tools
+dist/
+.tools/
+build/assets/
+
+# Local user configuration (publish only the example template)
+尺寸标注工具_config.json
+
+# Local screenshots and temporary files
+ui-*.png
+exe-*.png
+*.pre-repair
+*.pre-ui-redesign
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
